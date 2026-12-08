@@ -1,0 +1,31 @@
+{
+  "name": "indrava-zapier",
+  "version": "0.1.0",
+  "description": "Indrava app for Zapier (Zapier Platform CLI): schedule and publish social media posts, react to Indrava events.",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "typecheck": "node --check index.js",
+    "test": "vitest run",
+    "validate": "zapier validate",
+    "push": "zapier push"
+  },
+  "dependencies": {
+    "zapier-platform-core": "19.3.0"
+  },
+  "devDependencies": {
+    "nock": "15.0.7",
+    "vitest": "5.1.2",
+    "zapier-platform-cli": "19.3.0",
+    "zapier-platform-schema": "19.3.0"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/IndravaPosting/indrava-zapier#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IndravaPosting/indrava-zapier.git"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
